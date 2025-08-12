@@ -46,7 +46,7 @@
 
           <li>
             <a href="mailto:info@homeverse.com" class="header-top-link">
-              <ion-icon name="mail-outline"></ion-icon>
+              <ion-icon class="i" name="mail-outline"></ion-icon>
 
               <span>info@homeverse.com</span>
             </a>
@@ -54,7 +54,7 @@
 
           <li>
             <a href="#" class="header-top-link">
-              <ion-icon name="location-outline"></ion-icon>
+              <ion-icon class="i" name="location-outline"></ion-icon>
 
               <address>15/A, Nest Tower, NYC</address>
             </a>
@@ -64,6 +64,12 @@
 
         <div class="wrapper">
           <ul class="header-top-social-list">
+
+            <li>
+              <a href="https://wa.me/6281234567890" class="header-top-social-link" target="_blank" rel="noopener">
+                <ion-icon name="logo-whatsapp"></ion-icon>
+              </a>
+            </li>
 
             <li>
               <a href="https://www.facebook.com/people/Margoland/61578969986996/?rdid=73eOHNBR58WanilA&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1YbkdahUrr%2F"
@@ -90,19 +96,29 @@
 
     <div class="header-bottom">
       <div class="container">
-
-        <a href="#" class="logo">
-          <img src="./assets/images/logoM.png" width="140" alt="Homeverse logo">
-        </a>
-
+        <div class="col-logo-nav">
+          <a href="#" class="logo">
+            <img src="./assets/images/logoM.png" width="140" alt="Homeverse logo">
+          </a>
+          <button class="header-bottom-actions-btn" data-nav-open-btn aria-label="Open Menu">
+            <ion-icon name="menu-outline"></ion-icon>
+          </button>
+        </div>
         <nav class="navbar" data-navbar>
 
           <div class="navbar-top">
 
-            <a href="#" class="logo">
-              <img src="./assets/images/logoM.png" alt="Homeverse logo">
-            </a>
+           <a href="#" class="logo">
+  <img src="./assets/images/logoM.png" alt="Homeverse logo" class="logo-img">
+</a>
 
+<style>
+@media (max-width: 568px) {
+  .logo-img {
+    content: url("./assets/images/original-black-caption.png"); 
+  }
+}
+</style>
             <button class="nav-close-btn" data-nav-close-btn aria-label="Close Menu">
               <ion-icon name="close-outline"></ion-icon>
             </button>
@@ -134,7 +150,7 @@
 
         </nav>
 
-        <div class="header-bottom-actions">
+        <!-- <div class="header-bottom-actions">
 
 
 
@@ -146,13 +162,9 @@
 
 
 
-          <button class="header-bottom-actions-btn" data-nav-open-btn aria-label="Open Menu">
-            <ion-icon name="menu-outline"></ion-icon>
+         
 
-            <span>Menu</span>
-          </button>
-
-        </div>
+        </div> -->
 
       </div>
     </div>
@@ -163,7 +175,7 @@
 
 
 
-  <main>
+  <main style="margin-top: -120px;">
     <article>
 
       <!-- 
@@ -171,28 +183,26 @@
       -->
 
       <section class="hero" id="home">
-        <div class="container">
+        <div class="container" id="container-home">
 
           <div class="hero-content">
-
-            <p class="hero-subtitle">
-              <ion-icon name="home" style="color: #551315;"></ion-icon>
-
-              <span>Margolan ID</span>
-            </p>
-
-            <h2 class="h1 hero-title">Wujudkan <strong>Rumah Impian</strong> Anda <strong>Tanpa</strong> Stres,
-              <strong>Tanpa</strong> Biaya Siluman, dan <strong>Dijamin</strong> Tepat Waktu.
+            <h2 class="h1 hero-title"><strong>Wujudkan Rumah Impian Anda Tanpa Stres, Tanpa Biaya Siluman,
+                dan Dijamin Tepat Waktu.</strong>
             </h2>
 
             <p class="hero-text">
               Wujudkan Rumah Impian Anda Tanpa Stres, Tanpa Biaya Siluman, dan Dijamin Tepat Waktu.
             </p>
-
-            <p class="hero-text-rating"><box-icon name='star' type='solid' color='#fab914'></box-icon> 4.9/5.0 dari 100+
-              Klien Bahagia</p>
-          <a href="https://wa.me/628113320058"> <button class="btn">KONSULTASI DESAIN & RAB GRATIS</button></a> 
+            <div class="col-btn">
+              <a href="https://wa.me/628113320058"> <button class="btn"><ion-icon name="headset-outline"></ion-icon>
+                  KONSULTASI DESAIN & RAB GRATIS</button></a>
+              <button class="uniq-blur-btn">
+                <ion-icon name="play" class="uniq-icon"></ion-icon>
+                <span>MargoLand</span>
+              </button>
+            </div>
           </div>
+          <img src="/assets/images/figuran.png" class="img-figuran" alt="">
           <!-- 
           <figure class="hero-banner">
             <img src="./assets/images/hero-banner.png" alt="Modern house model" class="w-100">
@@ -200,14 +210,6 @@
 
         </div>
       </section>
-
-
-
-
-
-      <!-- 
-        - #ABOUT
-      -->
 
       <section class="about" id="about">
         <div class="container">
@@ -219,10 +221,12 @@
           </figure>
 
           <div class="about-content">
+            <div class="col-title-informasi"
+              style="border-left: 5px solid #551315;padding-left: 10px;margin-bottom: 20px;">
+              <p class="section-subtitle">Informasi</p>
 
-            <p class="section-subtitle" style="margin-bottom: 10px;">Informasi</p>
-
-            <h2 class="h2 section-title">Membangun Rumah Bisa Jadi Mimpi Buruk ?</h2>
+              <h2 class="h2 section-title">Membangun Rumah Bisa Jadi Mimpi Buruk ?</h2>
+            </div>
 
             <p class="about-text">
               Kami paham betul kekhawatiran terbesar Anda saat akan membangun rumah. Apakah ini yang Anda takutkan?
@@ -244,8 +248,8 @@
                   <ion-icon name="leaf-outline"></ion-icon>
                 </div>
 
-                <p class="about-item-text">Budget Bengkak Tiba-Tiba? Banyak biaya tersembunyi yang muncul di tengah
-                  jalan tanpa penjelasan</p>
+                <p class="about-item-text">Kualitas Bangunan Mengecewakan? Spesifikasi material tidak sesuai dengan
+                  janji awal, hasil tidak rapi.</p>
               </li>
 
               <li class="about-item">
@@ -253,8 +257,8 @@
                   <ion-icon name="wine-outline"></ion-icon>
                 </div>
 
-                <p class="about-item-text"> Kualitas Bangunan Mengecewakan? Spesifikasi material tidak sesuai dengan
-                  janji awal, hasil tidak rapi.</p>
+                <p class="about-item-text">Budget Bengkak Tiba-Tiba? Banyak biaya tersembunyi yang muncul di tengah
+                  jalan tanpa penjelasan</p>
               </li>
 
               <li class="about-item">
@@ -274,166 +278,162 @@
             </p>
 
 
+
           </div>
 
         </div>
       </section>
 
 
-      <div class="margo-section" id="keunggulan">
-        <div class="margo-header-text">
-          Di <strong> Margo Land </strong>, Kami Menghapus Semua <strong>Kekhawatiran Anda </strong>.
-        </div>
-        <p class="margo-subtext">
-          Margo Land bukan sekadar perusahaan kontraktor. Kami adalah
-          <b>mitra konstruksi terpercaya Anda</b>. Kami memposisikan diri sebagai
-          spesialis bangun rumah yang mengedepankan <b>Transparansi, Kualitas,
-            dan Ketepatan Waktu</b> sebagai pilar utama layanan kami.
-          Bagi kami, membangun rumah adalah membangun kepercayaan.
-        </p>
-
-        <div class="margo-features">
-          <div class="margo-feature">
-            <ion-icon name="document-text-outline" class="margo-icon"></ion-icon>
-            <h3>Transparansi Total</h3>
-            <p>RAB detail & mengikat. Tidak ada biaya tambahan tanpa persetujuan Anda.</p>
-          </div>
-
-          <div class="margo-feature">
-            <ion-icon name="trophy-outline" class="margo-icon"></ion-icon>
-            <h3>Kualitas Premium</h3>
-            <p>Material pilihan & tukang berpengalaman dengan mandor profesional.</p>
-          </div>
-
-          <div class="margo-feature">
-            <ion-icon name="calendar-outline" class="margo-icon"></ion-icon>
-            <h3>Manajemen Proyek</h3>
-            <p>Jadwal terstruktur & laporan progress mingguan yang transparan.</p>
-          </div>
-
-          <div class="margo-feature">
-            <ion-icon name="shield-checkmark-outline" class="margo-icon"></ion-icon>
-            <h3>Garansi & Layanan</h3>
-            <p>Garansi konstruksi hingga 1 tahun pasca serah terima kunci.</p>
-          </div>
-        </div>
-
-
-        <div class="margo-table-section">
-          <div class="margo-table-title">✨ Inilah yang Membuat Margo Land Berbeda</div>
-          <div class="table-container">
-            <table class="margo-table">
-              <thead>
-                <tr>
-                  <th>Fitur</th>
-                  <th>Kontraktor Biasa</th>
-                  <th>Margo Land</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>Anggaran</td>
-                  <td>RAB samar, rawan berubah</td>
-                  <td>RAB detail & transparan, Garansi Harga Tetap</td>
-                </tr>
-                <tr>
-                  <td>Update Proyek</td>
-                  <td>Sulit dihubungi, tanpa laporan jelas</td>
-                  <td>Akses ke Grup Laporan Khusus, update rutin</td>
-                </tr>
-                <tr>
-                  <td>Kualitas</td>
-                  <td>Tidak terjamin</td>
-                  <td>Garansi Material Sesuai Kontrak</td>
-                </tr>
-                <tr>
-                  <td>Jadwal</td>
-                  <td>Sering molor</td>
-                  <td>Jadwal Kerja Terperinci, komitmen pada timeline</td>
-                </tr>
-                <tr>
-                  <td>Garansi</td>
-                  <td>Tidak ada/terbatas</td>
-                  <td>Garansi Konstruksi 1 Tahun & Perawatan</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-      </div>
-
-
-
-      <div class="steps-section" id="carakerja">
-        <h3 class="section-subtitle">Proses :</h3>
-        <h2 class="section-title" style="color: #333;">Mewujudkan Rumah Impian Anda dalam 4 Langkah Mudah</h2>
-
-        <ol class="steps-list">
-          <li>
-            <div class="step-number">1</div>
-            <div class="step-content">
-              <span class="step-title">Konsultasi & Survei Lokasi (Gratis)</span>
-              <p>Ceritakan rumah impian Anda. Tim kami akan membantu merancang konsep dan melakukan survei.</p>
-            </div>
-          </li>
-
-          <li>
-            <div class="step-number">2</div>
-            <div class="step-content">
-              <span class="step-title">Desain & RAB Transparan</span>
-              <p>Kami siapkan desain 3D dan RAB super detail. Anda bisa revisi hingga sesuai dengan keinginan dan
-                budget.</p>
-            </div>
-          </li>
-
-          <li>
-            <div class="step-number">3</div>
-            <div class="step-content">
-              <span class="step-title">Eksekusi & Pembangunan</span>
-              <p>Tim ahli kami mulai bekerja. Anda bisa memonitor progresnya secara real-time melalui update rutin.</p>
-            </div>
-          </li>
-
-          <li>
-            <div class="step-number">4</div>
-            <div class="step-content">
-              <span class="step-title">Serah Terima & Garansi</span>
-              <p>Rumah impian Anda siap dihuni! Lengkap dengan serah terima kunci dan sertifikat garansi dari Margo
-                Land.</p>
-            </div>
-          </li>
-        </ol>
-      </div>
-
-      <div class="cta-section">
-        <h3 style="color: #333;">Siap Mengambil Langkah Pertama untuk Rumah Impian Anda?</h3>
-        <p>
-          Jangan biarkan impian Anda hanya menjadi angan-angan. Diskusikan rencana Anda dengan ahli kami.
-          Dapatkan gambaran desain, estimasi biaya yang akurat, dan solusi terbaik untuk rumah Anda.
-          <b>100% GRATIS</b> dan tanpa kewajiban apapun.
-        </p>
-
-        <ul class="cta-list">
-          <li><ion-icon name="checkmark-circle-outline"></ion-icon> Analisa dan potensi desain terbaik di lahan Anda.
-          </li>
-          <li><ion-icon name="checkmark-circle-outline"></ion-icon> Estimasi Rencana Anggaran Biaya (RAB) yang akurat.
-          </li>
-          <li><ion-icon name="checkmark-circle-outline"></ion-icon> Tips cerdas menghemat budget tanpa mengurangi
-            kualitas.</li>
-          <li><ion-icon name="checkmark-circle-outline"></ion-icon> Jawaban atas semua pertanyaan Anda seputar proses
-            bangun rumah.</li>
-        </ul>
-
-        <button class="cta-btn">Konsultasi Gratis Sekarang!</button>
-      </div>
-
-
-
 
       <!-- 
-        - #CTA
+        - #ABOUT
       -->
+
+      <section class="uniq-section">
+        <div class="uniq-container">
+          <div class="uniq-left">
+            <div class="uniq-title-box">
+              <h3>Keunggulan</h3>
+              <h2>Di <span>MargoLand</span> , Kami Menghapus Semua Kekhawatiran Anda.</h2>
+            </div>
+            <p>
+              Margo Land Bukan Sekedar Perusahaan Kontraktor. Kami Adalah Mitra Konstruksi Terpercaya Anda.
+              Kami Memposisikan Diri Sebagai Spesialis Bangun Rumah Yang Mengedepankan Transparansi, Kualitas, Dan
+              Ketepatan Waktu Sebagai Pilar Utama Layanan Kami.
+              Bagi Kami, Membangun Rumah Adalah Membangun Kepercayaan.
+            </p>
+          </div>
+
+          <div class="uniq-right">
+            <img src="assets/images/pict-2.png" alt="Tim Konstruksi">
+          </div>
+        </div>
+
+        <div class="uniq-cards">
+          <div class="uniq-card">
+            <ion-icon name="document-text-outline"></ion-icon>
+            <h4>Transparansi Total</h4>
+            <p>RAB Detail & Menjadi, Tidak Ada Biaya Tambahan Tanpa Persetujuan Anda.</p>
+          </div>
+          <div class="uniq-card">
+            <ion-icon name="star-outline"></ion-icon>
+            <h4>Kualitas Premium</h4>
+            <p>Material Pilihan & Tukang Berpengalaman Dengan Mandor Profesional.</p>
+          </div>
+          <div class="uniq-card">
+            <ion-icon name="clipboard-outline"></ion-icon>
+            <h4>Manajemen Proyek</h4>
+            <p>Jadwal Terstruktur & Laporan Progress Mingguan Yang Transparan.</p>
+          </div>
+          <div class="uniq-card">
+            <ion-icon name="shield-checkmark-outline"></ion-icon>
+            <h4>Garansi & Layanan</h4>
+            <p>Garansi Konstruksi Hingga 1 Tahun Pasca Serah Terima Kunci.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="uniq-table-section">
+        <h3>Inilah yang Membuat Margo Land Berbeda</h3>
+        <div class="uniq-table-wrapper">
+          <table class="uniq-table">
+            <thead>
+              <tr>
+                <th>Fitur</th>
+                <th>Kontraktor Biasa</th>
+                <th>MargoLand</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Anggaran</td>
+                <td>RAB samar, rawan berubah</td>
+                <td>RAB detail & transparan, Garansi Harga Tetap</td>
+              </tr>
+              <tr class="highlight-row">
+                <td>
+                  <div class="icon-wrapper">
+                    Update Proyek
+                  </div>
+                </td>
+                <td>Sulit dihubungi, tanpa laporan jelas</td>
+                <td>Akses ke Grup Laporan Khusus, update rutin</td>
+              </tr>
+              <tr>
+                <td>Kualitas</td>
+                <td>Tidak terjamin</td>
+                <td>Garansi Material Sesuai Kontrak</td>
+              </tr>
+              <tr>
+                <td>Jadwal</td>
+                <td>Sering molor</td>
+                <td>Jadwal Kerja Terperinci, komitmen pada timeline</td>
+              </tr>
+              <tr>
+                <td>Garansi</td>
+                <td>Tidak ada/terbatas</td>
+                <td>Garansi Konstruksi 1 Tahun & Perawatan</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="steps-section">
+        <div class="steps-inner">
+
+          <h4>Cara Kerja</h4>
+          <h2>Mewujudkan Rumah Impian Anda dalam 4 Langkah Mudah</h2>
+
+          <div class="steps-grid">
+            <div class="steps-column">
+              <div class="step">
+                <div class="num">1</div>
+                <h3>Konsultasi & Survei Lokasi (Gratis)</h3>
+                <p>Ceritakan Rumah Impian Anda. Tim Kami Akan Membantu Merancang Konsep dan Melakukan Survei.</p>
+              </div>
+              <div class="step">
+                <div class="num">2</div>
+                <h3>Desain & RAB Transparan</h3>
+                <p>Kami Siapkan Desain 3D dan RAB Super Detail. Anda Bisa Revisi Hingga Sesuai Dengan Keinginan dan
+                  Budget.</p>
+              </div>
+            </div>
+
+            <div class="worker">
+              <img src="assets/images/pict-3.png" alt="Pekerja">
+            </div>
+
+            <div class="steps-column">
+              <div class="step">
+                <div class="num">3</div>
+                <h3>Eksekusi & Pembangunan</h3>
+                <p>Tim AHLI Kami Realisasikan Desain Anda. Bisa Memantau Progres Secara Real-Time Melalui Update Rutin.
+                </p>
+              </div>
+              <div class="step">
+                <div class="num">4</div>
+                <h3>Serah Terima & Garansi</h3>
+                <p>Penyerahan Tepat Waktu dan Garansi Konstruksi. Kami Jaga Kualitas Pasca Serah Terima Kunci.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="cta">
+            <div class="cta-title">Siap Mengambil Langkah Pertama untuk Rumah Impian Anda?</div>
+            <p>Jangan Biarkan Impian Anda Hanya Menjadi Angan-Angan. Diskusikan Rencana Anda Dengan Ahli Kami.</p>
+            <ul>
+              <li>✔ Analisa Dan Potensi Desain Terbaik Untuk Lahan Anda.</li>
+              <li>✔ Estimasi Rencana Anggaran Biaya (RAB) Yang Akurat.</li>
+              <li>✔ Rekomendasi Material Berkualitas Sesuai Anggaran.</li>
+              <li>✔ Jawaban Atas Semua Pertanyaan Anda Seputar Proses Bangun Rumah.</li>
+            </ul>
+            <a href="#" class="btn">KONSULTASI GRATIS SEKARANG</a>
+          </div>
+
+        </div>
+      </section>
 
 
 
